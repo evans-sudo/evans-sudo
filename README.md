@@ -1,5 +1,2 @@
-## :wave: HI, I'm Evans
-:zap: Security Engineer 
-<p>I am driven about cybersecurity and
-enjoy developing, creating and contributing to solutions that can positively impact an
-organization and the people it serves.</p>
+## :wave: Hi  there, I'm Evans
+<p>I'm a full-stack software engineer passionate about building great software.</p>
